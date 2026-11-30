@@ -129,6 +129,7 @@ p { max-width: 40ch; line-height: 1.85; }
 .contact { background: var(--gold); text-align: center; }
 .contact .eyebrow { margin: 0 auto 38px; }
 .contact h2 { margin-inline: auto; }
+.contact h2 em { color: var(--green); }
 .contact > p:not(.eyebrow) { margin: 30px auto 0; font-size: 14px; }
 .email { display: inline-flex; gap: 32px; margin-top: 60px; padding-bottom: 10px; border-bottom: 2px solid var(--green); font: 600 clamp(20px, 2.8vw, 38px) "DM Sans", sans-serif; }
 .contact-meta { display: grid; grid-template-columns: 1fr 1fr; margin-top: 15vh; padding-top: 24px; border-top: 1px solid color-mix(in srgb, var(--green) 28%, transparent); text-align: left; }

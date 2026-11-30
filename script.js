@@ -24,3 +24,7 @@ mobileNav.querySelectorAll('a').forEach((link) => link.addEventListener('click',
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') closeMenu();
 });
+
+window.matchMedia('(max-width: 760px)').addEventListener('change', (event) => {
+  if (!event.matches && menuButton.getAttribute('aria-expanded') === 'true') closeMenu();
+});
